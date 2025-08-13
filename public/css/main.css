@@ -1,0 +1,244 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@300&family=Poppins:wght@300&display=swap');
+
+:root {
+    --blue: #0096c7;
+    --pink: #c9184a;
+  }
+  
+
+
+
+
+
+
+/* Real css */
+
+.container-1 {
+    height: 400px;
+    width: 400px;
+    position: relative;
+    margin-bottom:180px;
+  }
+
+  .logo {
+    z-index: 100;
+    position: absolute;
+    left:100px;
+  }
+  
+  .logo img{
+    margin-left:15px;
+    margin-top: 10px;
+  }
+
+  .menu {
+    z-index: 100;
+    position: absolute;
+  }
+
+  .navbar-menu {
+    margin-right:80px;
+  }
+
+  .text-menu{
+    margin-right:20px;
+    text-transform: uppercase;
+    color:black;
+    font-weight: bold;
+    font-family: 'Poppins', sans-serif;
+    font-size:15px;
+    letter-spacing:2px;
+  }
+
+  .navbar-menu a:hover{
+    color:  var(--pink) !important;
+  }
+
+  .login-menu{
+    background-color: transparent;
+    text-transform: uppercase;
+    color:black;
+    font-weight: bold;
+    font-family: 'Poppins', sans-serif;
+    letter-spacing:2px;
+    font-size: 13px; 
+    border:2px solid var(--pink); 
+    color: var(--pink);
+    padding:4px 23px 4px 23px;
+  }
+  .navbar-menu  .login-menu:hover {
+    background-color: var(--pink);
+    box-shadow: 0px 15px 20px rgba(230, 129, 179, 0.4);
+    color: #fff !important;
+    border:2px solid var(--pink); 
+    transform: translateY(-7px);
+  }
+
+  .cover-image {
+    position: absolute;
+    margin: 0 auto;
+  }
+
+  .cover-title {
+    z-index: 100;
+    position: absolute;
+    color: black;
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    font-weight: 900;
+    left: 130px;
+    top: 225px;
+    color: var(--blue);
+    width:900px;
+    line-height: 40px;
+  }
+  
+  .cover-description {
+    z-index: 100;
+    position: absolute;
+    color: black;
+    font-family: 'Poppins', sans-serif;
+    font-size: 36px;
+    font-weight: bold;
+    text-transform: uppercase;
+    left: 130px;
+    top: 270px;
+    width:550px;
+  }
+
+
+  /* cards layout */
+
+  .container-2{
+    margin: 0px 60px 100px 60px;
+
+  }
+
+  .container-2 h3 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-weight: 600;
+    position: relative;
+    
+  }
+  
+   div [class^="col-"]{
+    padding-left:5px;
+    padding-right:5px;
+  }
+   .card{
+    transition:0.5s;
+    cursor:pointer;
+    padding:20px;
+
+  }
+  .card-title{  
+    font-size:15px;
+    transition:1s;
+    cursor:pointer;
+    font-weight: bold;
+  }
+
+  .card-subtitle{  
+    font-size:12px;
+    transition:1s;
+    cursor:pointer;
+    color:var(--blue);
+  }
+
+  .card:hover{
+    transform: scale(1.05);
+    box-shadow: 10px 10px 15px rgba(0,0,0,0.3);
+  }
+  .card-text{
+    height:80px;  
+  }
+
+  .card-button{
+    text-align: left;
+    background-color: transparent;
+    margin-top: -17px;
+    margin-left:-5px;
+    font-size: 13px;
+  }
+  .card-button:hover{ 
+    color:var(--blue);
+  }
+  
+  .card::before, .card::after {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    transform: scale3d(0, 0, 1);
+    transition: transform .3s ease-out 0s;
+    background: rgba(255, 255, 255, 0.1);
+    content: '';
+    pointer-events: none;
+  }
+  .card::before {
+    transform-origin: left top;
+  }
+  .card::after {
+    transform-origin: right bottom;
+  }
+  .card:hover::before, .card:hover::after, .card:focus::before, .card:focus::after {
+    transform: scale3d(1, 1, 1);
+  }
+
+
+  /* services layout */
+  .container-3 {
+     padding:0px 155px 0px 155px;
+     background: var(--blue);
+  }
+  
+  .container-3 h1::after {
+    content: '';
+    background: var(--blue);
+    width: 100px;
+    height: 5px;
+    position: absolute;
+    bottom: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  
+  .container-3 .row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-gap: 30px;
+  }
+  
+  .service {
+    text-align: center;
+    padding: 65px 10px;
+    font-size: 13px;
+    cursor: pointer;
+    color: #fff;
+    transition: transform 0.5s, background 0.5s;
+    width:100px;
+  }
+
+  .service i {
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: #fff;
+  }
+  
+  .service h5 {
+    font-weight: 600;
+    margin-bottom: 8px;
+    font-size: 18px;
+    color: #fff;
+  }
+  
+  .service:hover {
+    background: var(--blue);
+    color: #fff;
+    transform: scale(1.05);
+  }
+  
+ 
+  
